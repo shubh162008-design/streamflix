@@ -1,4 +1,4 @@
-# 🎬 Netflix India Landing Page Clone
+# 🎬 Streamflix India Landing Page Clone
 
 A responsive front-end clone of the Netflix India landing page built using **HTML5** and **CSS3**.
 
